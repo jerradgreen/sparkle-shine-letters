@@ -250,7 +250,7 @@ const topperGapPx = mobilePortrait ? -Math.max(6, Math.round(mainLetterPx * 0.08
 const bottomOffsetPx = isMobile ? 40 : 28;
 
   return (
-    <div className="marquee-visualizer relative overflow-visible bg-background text-foreground">
+    <div id="marquee-visualizer" className="marquee-visualizer scroll-mt-24 relative overflow-visible bg-background text-foreground">
       {/* Background */}
       <div 
         className="marquee-background absolute inset-0 bg-cover bg-no-repeat"
