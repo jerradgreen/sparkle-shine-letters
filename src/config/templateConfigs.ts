@@ -498,7 +498,7 @@ export const foodTruckSignsConfig: TemplateConfig = {
   
   hero: {
     headline: "Custom Food Truck Signs for Trucks & Trailers",
-    subheadline: "Light-up roof letters and custom metal logo signs for food trucks, trailers, and pop-ups. Choose a fixed, removable, or fold-down roof rack based on how you travel and where the sign needs to fit.",
+    subheadline: "Light-up roof letters and custom metal logo signs for food trucks, trailers, and pop-ups. Choose a removable rack for a smaller sign you can take inside, or a fold-down rack for a larger sign you’d rather leave attached. Fixed racks are also available.",
     ctaText: "Start My Custom Food Truck Sign",
     secondaryCtaText: "Explore Food Truck Projects",
     ctaAction: "pricing",
