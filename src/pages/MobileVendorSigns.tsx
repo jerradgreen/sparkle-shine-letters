@@ -389,7 +389,7 @@ const MobileVendorSigns = () => {
               Our custom food truck signage and trailer signage is fabricated from welded steel and designed for bold visual impact across mobile environments — from food trucks and coffee trailers to mobile bars, pop-ups, and event vendor setups. Every illuminated food truck sign is hand-built with marquee-style bulbs or LED options to maximize visibility day and night.
             </p>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              We can fabricate permanent, removable, or fold-down bracket options depending on how you plan to mount your sign. Final installation and mounting methods are handled by the customer or their installer based on their specific vehicle setup.
+              For smaller signs, we often recommend a removable rack so you can take the sign down and carry it inside the truck or trailer. A fold-down rack can make more sense for a larger sign you’d rather leave attached. Fixed racks are also available. You or your installer will handle final mounting based on your vehicle setup.
             </p>
             <p className="text-muted-foreground text-sm leading-relaxed">
               For fully integrated brand marks and dimensional metal logo builds, explore our <Link to="/3d-logos" className="text-primary underline hover:text-primary/80 transition-colors">Custom Logo Signs</Link>. Need freestanding illuminated letters for mobile displays and events? Check out our <Link to="/event-standup-signs" className="text-primary underline hover:text-primary/80 transition-colors">36"/48" Stand-Up Letters</Link>.
