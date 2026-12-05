@@ -182,13 +182,13 @@ export const layeredSignsConfig: TemplateConfig = {
 
 // Wall-Hanging Marquee Signs Template
 export const wallHangingConfig: TemplateConfig = {
-  pageTitle: "Custom Marquee Signs & Lighted Letters | Vintage Marquee Lights",
+  pageTitle: "Custom Wall-Mounted Marquee Letters & Signs | Vintage Marquee Lights",
   metaDescription: "Custom marquee signs and lighted letters handcrafted from steel since 2008. Order any word, name, or phrase for your bar, restaurant, home, studio, or business. Plug in and glow.",
   keywords: ["custom marquee sign", "custom lighted sign", "custom marquee letters", "lighted sign for bar", "custom sign for business", "vintage marquee letters", "custom metal sign with lights"],
   
   hero: {
-    headline: "Custom Marquee Signs Built to Order",
-    subheadline: "Handcrafted steel letters that hang like artwork and glow with timeless charm. Order any word, name, or phrase for your bar, restaurant, home, studio, or business. Just plug in and enjoy.",
+    headline: "Custom Wall-Mounted Marquee Letters & Signs",
+    subheadline: "Handcrafted steel letters with warm marquee bulbs, made to hang on your wall. Order a word, name, or phrase for a restaurant, home bar, game room, studio, or retail space.",
     ctaText: "Get a Custom Quote in Under 5 Minutes",
     secondaryCtaText: "See Sign Examples",
     ctaAction: "pricing",
@@ -498,7 +498,7 @@ export const foodTruckSignsConfig: TemplateConfig = {
   
   hero: {
     headline: "Custom Food Truck Signs for Trucks & Trailers",
-    subheadline: "Custom-fabricated metal signs built for food trucks, trailers, and pop-ups. From glowing marquee letters to bold layered logos, we create high-impact signage that draws attention and drives foot traffic.",
+    subheadline: "Light-up roof letters and custom metal logo signs for food trucks, trailers, and pop-ups. Choose a fixed, removable, or fold-down roof rack based on how you travel and where the sign needs to fit.",
     ctaText: "Start My Custom Food Truck Sign",
     secondaryCtaText: "Explore Food Truck Projects",
     ctaAction: "pricing",
@@ -618,11 +618,11 @@ export const foodTruckSignsConfig: TemplateConfig = {
       },
       {
         question: "What sizes do you offer?",
-        answer: "We can make almost any size to fit your truck or trailer. We charge by the square-inch and per color. Let us know what space you're working with and we'll design the perfect sign for you."
+        answer: "Roof-rack marquee letters are typically 16 to 24 inches tall. The price is the same anywhere in that range for the same wording and style. We check your available roof space and travel clearance before finalizing the size and rack."
       },
       {
-        question: "What size sign works best for a food truck or trailer?",
-        answer: "It depends on available roof or fascia space. We charge by the square inch and per color, so smaller builds (2-3 letters) start lower while full-width name signs scale up accordingly. Roof-mount signs need clearance for transport, while side-mount signs can run longer. Send us your truck dimensions and we will recommend the best fit."
+        question: "How much does a light-up food truck roof sign cost?",
+        answer: "Roof-letter quotes depend on the number of letters and the font. Simple block letters cost less than serif, script, or decorative lettering. A standard quote includes paint, a roof rack, and delivery; powder coating costs extra. Wall-mounted layered logos are priced separately by size, layers, and detail."
       },
       {
         question: "Can these signs be used on a truck or trailer that travels on highways?",
@@ -653,13 +653,13 @@ export const foodTruckSignsConfig: TemplateConfig = {
 
 // Custom Logo Signs Template
 export const logoSignsConfig: TemplateConfig = {
-  pageTitle: "Custom Business Signs & Logo Signs | Vintage Marquee Lights",
+  pageTitle: "Custom Layered Metal Logo Signs | Vintage Marquee Lights",
   metaDescription: "Custom metal signs built from your logo, design, or idea. Handcrafted for restaurants, bars, offices, retail stores, and any business that wants a sign that actually looks like them. Plug in and glow.",
   keywords: ["custom business sign", "custom metal sign", "custom logo sign", "custom sign for restaurant", "custom sign for office", "custom lighted business sign", "custom sign maker"],
   
   hero: {
-    headline: "Custom Signs Built From Your Design",
-    subheadline: "Send us your logo, your name, or just an idea. We build it from metal by hand and ship it ready to hang. Restaurants, bars, offices, retail stores, and homes across the country have one on their wall.",
+    headline: "Custom Layered Metal Logo Signs",
+    subheadline: "Turn your logo into a dimensional metal sign for a restaurant, brewery, shop, or lobby. We build it in layers, with marquee bulbs when the design calls for them, and ship it ready to hang.",
     ctaText: "Start Your Custom Project",
     secondaryCtaText: "Explore Past Custom Builds",
     ctaAction: "pricing",
@@ -781,7 +781,7 @@ export const logoSignsConfig: TemplateConfig = {
       },
       {
         question: "What sizes do you offer?",
-        answer: "We can make almost any size, but most signs range from 24\" to 60\" wide. Let us know what space you're working with. We charge by the square-inch and per color."
+        answer: "Most logo signs are 24 to 60 inches wide. The quote depends on the finished dimensions, the number of metal layers or colors, and details such as lighting or a custom finish."
       },
       {
         question: "Can I use my logo or design?",

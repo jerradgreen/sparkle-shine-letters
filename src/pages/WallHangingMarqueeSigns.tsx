@@ -417,10 +417,23 @@ const WallHangingMarqueeSigns = () => {
             </div>
 
             <div>
-              <h3 className="text-xl font-bold mb-3 text-foreground">The Ultimate Home Bar and Studio Statement</h3>
+              <h3 className="text-xl font-bold mb-3 text-foreground">Custom Marquee Signs for Home Bars and Game Rooms</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                You don't have to be a commercial business to want commercial-grade artisan craftsmanship. We build custom lighted signs for home bars, man caves, creative studios, and game rooms across the country. Spell out your family name, your favorite quote, or your personal brand in authentic, vintage-style marquee letters that hang cleanly on standard drywall and glow with the kind of warm, timeless light you just can't get from a store-bought sign. These are heirloom-quality pieces built to be passed down, not thrown out.
+                A short word above the bar leaves room for shelves and bottles. Script lettering can warm up a game room, and a layered logo can give a home theater its own identity. If you’re designing for a client, start with a photo of the wall and the width you have available.
               </p>
+              <div className="mt-5 grid gap-4 sm:grid-cols-2">
+                <figure>
+                  <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663459706891/OEhKxEmTkOQXIsBW.jpg" alt="Hola script marquee sign lit above the shelves in a home bar" className="aspect-[4/3] w-full rounded-lg object-cover" loading="lazy" decoding="async" />
+                  <figcaption className="mt-2 text-sm text-muted-foreground">Warm script lettering above a home bar.</figcaption>
+                </figure>
+                <figure>
+                  <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663459706891/MAqTpudUlyQRQzyB.jpg" alt="Starlight Theater illuminated sign mounted on the wall of a home theater" className="aspect-[4/3] w-full rounded-lg object-cover" loading="lazy" decoding="async" />
+                  <figcaption className="mt-2 text-sm text-muted-foreground">A custom sign gives a home theater its own name.</figcaption>
+                </figure>
+              </div>
+              <a href="/blog/custom-signs-for-home-bars-and-man-caves" className="mt-4 inline-block text-sm font-semibold text-primary underline underline-offset-4">
+                See more signs installed in homes
+              </a>
             </div>
 
             <div>

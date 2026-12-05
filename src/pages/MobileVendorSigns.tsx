@@ -248,7 +248,7 @@ const MobileVendorSigns = () => {
                 <div className="overflow-hidden rounded border border-border/60 bg-background">
                   <img
                     src={steakstopLeadAsset.url}
-                    alt="STEAKSTOP illuminated red letters installed above a black food trailer"
+                    alt="STEAKSTOP illuminated marquee letters mounted above the service windows on a black food trailer"
                     className="h-auto w-full object-contain"
                     loading="lazy"
                     width={1206}
@@ -256,7 +256,7 @@ const MobileVendorSigns = () => {
                   />
                 </div>
                 <figcaption className="pt-3 text-sm text-muted-foreground">
-                  The finished STEAKSTOP sign installed above the trailer.
+                  STEAKSTOP’s finished roof sign above the trailer’s service windows.
                 </figcaption>
               </figure>
             </div>

@@ -38,6 +38,12 @@ for (const route of known) {
 // These deep-page details were absent from the previous HTML summaries.
 const contentChecks = [
   ['/custom-marquee-signs', 'Exit Zero'],
+  ['/mobile-vendor-signs', 'How much does a light-up food truck roof sign cost?'],
+  ['/mobile-vendor-signs', 'Wall-mounted layered logos are priced separately'],
+  ['/mobile-vendor-signs', 'STEAKSTOP'],
+  ['/wall-hanging-signs', 'Custom Wall-Mounted Marquee Letters'],
+  ['/wall-hanging-signs', 'See more signs installed in homes'],
+  ['/3d-logos', 'Custom Layered Metal Logo Signs'],
   ['/event-standup-signs', 'Lexus'],
   ['/rental-inventory', '10-day'],
   ['/blog/how-much-does-a-custom-marquee-sign-cost', '$12,600'],
