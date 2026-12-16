@@ -165,7 +165,10 @@ export const MarqueeVisualizer = () => {
   const [letterSize, setLetterSize] = useState('36');
   const [topperOption, setTopperOption] = useState('NONE');
   const [customTopper, setCustomTopper] = useState('');
-  const [mainText, setMainText] = useState('ENTER TEXT');
+  const [mainText, setMainText] = useState('');
+  const [showTextError, setShowTextError] = useState(false);
+  const mainTextInputRef = useRef<HTMLInputElement>(null);
+  const previewText = mainText || 'ENTER TEXT';
   const [currentScale, setCurrentScale] = useState(1);
   const [isVisible, setIsVisible] = useState(false);
   const [viewportW, setViewportW] = useState((typeof window === 'undefined' ? 1280 : window.innerWidth));
@@ -203,19 +206,26 @@ export const MarqueeVisualizer = () => {
   };
 
   const updateCurrentScale = useCallback(() => {
-    const mainLetters = filterValidText(mainText);
+    const mainLetters = filterValidText(previewText);
     const scale = getScale(false, mainLetters.length, letterSize, currentScale);
     setCurrentScale(scale);
-  }, [mainText, letterSize, currentScale]);
+  }, [previewText, letterSize, currentScale]);
 
   useEffect(() => {
     updateCurrentScale();
   }, [mainText, letterSize, updateCurrentScale]);
 
   const openQuoteForm = () => {
+    const quoteText = mainText.trim();
+    if (!quoteText || /^enter\s+text$/i.test(quoteText)) {
+      setShowTextError(true);
+      mainTextInputRef.current?.focus();
+      return;
+    }
+
     // Build URL parameters to prefill the form
     const params = new URLSearchParams();
-    params.set('mainText', mainText);
+    params.set('mainText', quoteText);
     params.set('letterSize', letterSize);
     
     // Handle topper
@@ -229,7 +239,7 @@ export const MarqueeVisualizer = () => {
     navigate(`/quote/event-standup?${params.toString()}`);
   };
 
-const mainLetters = filterValidText(mainText);
+const mainLetters = filterValidText(previewText);
 const topperLetters = getTopperText();
 const isMobile = (typeof window === 'undefined' ? 1280 : window.innerWidth) <= 767;
 const isPortrait = (typeof window === 'undefined' ? 800 : window.innerHeight) > (typeof window === 'undefined' ? 1280 : window.innerWidth);
@@ -338,12 +348,13 @@ const bottomOffsetPx = isMobile ? 40 : 28;
                 <div className="flex gap-4 items-stretch max-md:flex-col">
                   <Input
                     id="mainText"
+                    ref={mainTextInputRef}
                     value={mainText}
-                    onChange={(e) => setMainText(e.target.value)}
-                    onFocus={() => {
-                      if (mainText === 'ENTER TEXT') {
-                        setMainText('');
-                      }
+                    aria-invalid={showTextError || undefined}
+                    aria-describedby={showTextError ? 'mainText-error' : undefined}
+                    onChange={(e) => {
+                      setMainText(e.target.value);
+                      setShowTextError(false);
                     }}
                     placeholder="Type Your Main Text Here"
                     className="text-lg flex-1"
@@ -355,6 +366,11 @@ const bottomOffsetPx = isMobile ? 40 : 28;
                     Get Quote in Under 5 min
                   </Button>
                 </div>
+                {showTextError && (
+                  <p id="mainText-error" role="alert" className="text-sm text-destructive">
+                    Enter the letters, numbers, or wording you want quoted.
+                  </p>
+                )}
               </div>
 
               <p className="mobile-note hidden max-md:block text-center text-sm text-muted-foreground mt-2 italic">
