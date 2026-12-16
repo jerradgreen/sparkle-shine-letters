@@ -19,7 +19,8 @@ const EventStandupQuote = () => {
 
   // Get URL parameters from visualizer
   const params = new URLSearchParams(location.search);
-  const mainText = sanitizeParam(params.get('mainText'));
+  const requestedText = sanitizeParam(params.get('mainText'));
+  const mainText = /^enter\s+text$/i.test(requestedText) ? '' : requestedText;
   const letterSize = sanitizeParam(params.get('letterSize'));
   const topper = sanitizeParam(params.get('topper'));
   const showTopper = params.get('showTopper') === 'true';
