@@ -4,7 +4,7 @@ const ThreeDLogosQuote = () => {
   return (
     <FormPageTemplate
       title="Custom Logo Sign Quote"
-      description="Get a custom quote for your custom logo sign"
+      description="An approximate size is fine. If you don’t know the dimensions, type “Help me choose a size” in the size field and we’ll work through it with you."
       formId="9"
     />
   );
