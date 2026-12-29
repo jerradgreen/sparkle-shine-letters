@@ -31,7 +31,7 @@ import fabricationCrewThreeAsset from "@/assets/custom-signs/fabrication-crew-3.
 const PAGE_URL = "https://inventory.vintagemarqueelights.com/custom-marquee-signs";
 const PAGE_TITLE = "Custom Marquee Signs & Custom Signs | Vintage Marquee Lights";
 const PAGE_DESCRIPTION =
-  "Custom marquee signs, light-up signs, logo signs and one-of-a-kind custom signs made to order since 2008. Send your logo, design or idea and get a quote.";
+  "Browse custom marquee signs, light-up signs, logo signs and one-of-a-kind custom signs made to order since 2008. See finished projects, then send your logo, design or idea for a quote.";
 
 // Real Vintage Marquee Lights project photography (Shopify CDN, project assets, Lovable asset CDN)
 const img = {
@@ -649,6 +649,12 @@ const CustomMarqueeSigns = () => {
               <Link to="/corporate-marquee-signs" className="text-primary underline hover:text-primary/80 transition-colors font-semibold">
                 event-style marquee letters
               </Link>.
+            </p>
+            <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
+              Comparing custom sign options for your business? Visit our main{' '}
+              <a href="https://vintagemarqueelights.com/" target="_blank" rel="noopener" className="text-primary underline hover:text-primary/80 transition-colors font-semibold">
+                custom sign showroom at vintagemarqueelights.com
+              </a>.
             </p>
           </div>
         </section>

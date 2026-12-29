@@ -143,9 +143,10 @@ const WallHangingMarqueeSigns = () => {
             </div>
             
             <div className="text-left">
-              <h1 className="text-2xl xl:text-3xl font-bold text-foreground mb-3 leading-tight">
+              {/* Desktop copy of the page heading; the single <h1> element is in the mobile layout above */}
+              <div role="heading" aria-level={1} className="text-2xl xl:text-3xl font-bold text-foreground mb-3 leading-tight">
                 {wallHangingConfig.hero.headline}
-              </h1>
+              </div>
               <p className="text-base text-muted-foreground leading-relaxed mb-2">
                 {wallHangingConfig.hero.subheadline}
               </p>
@@ -784,6 +785,21 @@ const WallHangingMarqueeSigns = () => {
             <a href="/blog/why-schools-buy-commercial-marquee-letters" className="text-primary underline hover:text-primary/80 transition-colors">
               Why Schools Buy Commercial Marquee Letters
             </a>.
+          </p>
+
+          <p className="text-muted-foreground text-sm mt-4 max-w-5xl mx-auto">
+            Outfitting a bar or restaurant? Read{' '}
+            <a href="/blog/custom-signs-for-bars-and-restaurants" className="text-primary underline hover:text-primary/80 transition-colors">
+              Custom Signs for Bars and Restaurants: How the Right Sign Transforms a Space
+            </a>.
+          </p>
+
+          <p className="text-muted-foreground text-sm mt-4 max-w-5xl mx-auto">
+            Comparing options for your space? See our{' '}
+            <a href="https://vintagemarqueelights.com/pages/custom-wall-hanging-marquee-letters" target="_blank" rel="noopener" className="text-primary underline hover:text-primary/80 transition-colors">
+              custom wall-hanging marquee letters buyer guide
+            </a>{' '}
+            on our main site.
           </p>
 
           <div className="text-center mt-8">

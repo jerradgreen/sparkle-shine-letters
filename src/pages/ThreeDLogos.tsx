@@ -129,9 +129,10 @@ const ThreeDLogos = () => {
           <div className="hidden lg:grid lg:grid-cols-2 gap-12 items-center">
             {/* Text on left */}
             <div className="text-left">
-              <h1 className="text-3xl xl:text-4xl font-bold text-foreground mb-4 leading-tight">
+              {/* Desktop copy of the page heading; the single <h1> element is in the mobile layout above */}
+              <div role="heading" aria-level={1} className="text-3xl xl:text-4xl font-bold text-foreground mb-4 leading-tight">
                 {logoSignsConfig.hero.headline}
-              </h1>
+              </div>
               <p className="text-lg text-muted-foreground mb-4 leading-relaxed">
                 {logoSignsConfig.hero.subheadline}
               </p>
@@ -459,6 +460,16 @@ const ThreeDLogos = () => {
           </p>
           <p className="text-muted-foreground leading-relaxed">
             Our custom business signs are designed specifically for high-visibility placements: corporate lobbies, reception areas, feature walls, entry points, and bar backs. Each piece is commissioned around your specific logo, your exact brand colors, and your physical space. The result is not a sign. It is a sculptural brand installation.
+          </p>
+          <p className="text-muted-foreground mt-4 leading-relaxed">
+            Planning a logo sign for your business? Read our{' '}
+            <a href="https://vintagemarqueelights.com/pages/custom-business-logo-signs" target="_blank" rel="noopener" className="text-primary underline hover:text-primary/80 transition-colors">
+              custom business logo sign buyer guide
+            </a>{' '}
+            on our main site, or see our article{' '}
+            <a href="/blog/custom-signs-for-bars-and-restaurants" className="text-primary underline hover:text-primary/80 transition-colors">
+              Custom Signs for Bars and Restaurants: How the Right Sign Transforms a Space
+            </a>.
           </p>
         </div>
       </section>

@@ -123,6 +123,10 @@ const MarqueeLetterRentalPricingGuide = () => {
             If you are ready to start or scale your business, explore our <Link to="/rental-business" className="text-primary hover:underline font-semibold">guide to starting a marquee rental business</Link> or visit our <Link to="/rental-inventory" className="text-primary hover:underline font-semibold">commercial-grade rental inventory packages</Link> to see our full line of commercial-grade signs.
           </p>
 
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            For booking frequency, revenue per event, and long-term ROI, read <Link to="/rental-business/profitability" className="text-primary hover:underline font-semibold">Is a Marquee Letter Rental Business Profitable?</Link>
+          </p>
+
         </article>
       </main>
 

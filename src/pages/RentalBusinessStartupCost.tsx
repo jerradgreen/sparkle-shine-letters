@@ -102,6 +102,9 @@ const RentalBusinessStartupCost = () => {
               <p className="text-base text-muted-foreground leading-relaxed mb-8 max-w-2xl mx-auto">
                 If you're serious about building or expanding a marquee letter rental business with commercial-grade inventory designed for long-term use, explore our <Link to="/rental-inventory" className="text-primary hover:underline font-semibold">complete rental business packages</Link>.
               </p>
+              <p className="text-base text-muted-foreground leading-relaxed mb-8 max-w-2xl mx-auto">
+                Weighing the return on that investment? Read <Link to="/rental-business/profitability" className="text-primary hover:underline font-semibold">Is a Marquee Letter Rental Business Profitable?</Link>
+              </p>
             </section>
           </div>
         </article>

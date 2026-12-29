@@ -131,12 +131,12 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Custom Marquee Signs & Letters | Vintage Marquee Lights</title>
-        <meta name="description" content="Custom marquee signs and letters built to own since 2008. Explore custom logo signs, business signs, event letters, food truck signs, and rental inventory." />
+        <meta name="description" content="Custom marquee signs and letters built to own since 2008. Browse sign styles and finished projects: custom logo signs, business signs, event letters, food truck signs, and rental inventory." />
         <meta name="keywords" content="marquee signs, vintage marquee lights, custom marquee letters, wall hanging signs, event signs, food truck signs, layered signs, sign rental business" />
         <link rel="canonical" href="https://inventory.vintagemarqueelights.com/" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Custom Marquee Signs & Letters | Vintage Marquee Lights" />
-        <meta property="og:description" content="Custom marquee signs and letters built to own since 2008. Wall-hanging, 3D logo, food truck, event letters, and rental inventory." />
+        <meta property="og:description" content="Custom marquee signs and letters built to own since 2008. Browse sign styles and finished projects: custom logo signs, business signs, event letters, food truck signs, and rental inventory." />
         <meta property="og:url" content="https://inventory.vintagemarqueelights.com/" />
         <link
           rel="preload"
@@ -372,6 +372,13 @@ const Index = () => {
         <div className="max-w-3xl mx-auto mb-8">
           <p className="text-muted-foreground leading-relaxed">
             Our <Link to="/3d-logos" className="text-primary underline hover:text-primary/80 transition-colors font-semibold">Custom Logo Signs</Link> are fabricated in layered metal with dimensional depth and hand-finished detail, designed to become the focal point of restaurants, boutiques, and office interiors. These commissioned builds elevate brand presence beyond flat signage and create a statement that feels architectural and intentional.
+          </p>
+          <p className="text-muted-foreground leading-relaxed mt-4">
+            Planning a custom sign for your business? Visit our main{' '}
+            <a href="https://vintagemarqueelights.com/" target="_blank" rel="noopener" className="text-primary underline hover:text-primary/80 transition-colors font-semibold">
+              custom sign showroom at vintagemarqueelights.com
+            </a>{' '}
+            for buyer guides to custom logo signs, wall-hanging marquee letters, and food truck and trailer signs.
           </p>
         </div>
 

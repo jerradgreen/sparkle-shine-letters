@@ -28,3 +28,8 @@
 - [x] Optimize and permanently host the four supplied Cold Beer visuals, including the rendered PDF mockup.
 - [x] Verify build, desktop/mobile layout, all eight images, metadata, overflow, and wall-hanging quote route without submission.
 - [x] Stop before deployment; publication remains user-controlled.
+
+- [x] Add visible descriptive links to the main vintagemarqueelights.com showroom and its three buyer guides from the homepage, `/custom-marquee-signs`, `/3d-logos`, `/wall-hanging-signs`, and `/mobile-vendor-signs`.
+- [x] Reposition inventory descriptions as style browsing and finished project examples; keep titles, H1 text, canonicals, and indexability.
+- [x] Add contextual internal links to the four unindexed pages and reduce the three custom routes to one `<h1>` element each.
+- [x] Verify build, prerendered output, desktop/mobile rendering, and quote entry links; stop before deployment.

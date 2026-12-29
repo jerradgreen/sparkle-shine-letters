@@ -183,7 +183,7 @@ export const layeredSignsConfig: TemplateConfig = {
 // Wall-Hanging Marquee Signs Template
 export const wallHangingConfig: TemplateConfig = {
   pageTitle: "Custom Wall-Mounted Marquee Letters & Signs | Vintage Marquee Lights",
-  metaDescription: "Custom marquee signs and lighted letters handcrafted from steel since 2008. Order any word, name, or phrase for your bar, restaurant, home, studio, or business. Plug in and glow.",
+  metaDescription: "Browse wall-hanging custom marquee signs and lighted letters handcrafted from steel since 2008. See letter styles, sizes, and finished projects for bars, restaurants, homes, and studios.",
   keywords: ["custom marquee sign", "custom lighted sign", "custom marquee letters", "lighted sign for bar", "custom sign for business", "vintage marquee letters", "custom metal sign with lights"],
   
   hero: {
@@ -493,7 +493,7 @@ export const standUpSignsConfig: TemplateConfig = {
 // Food Truck Signs Template
 export const foodTruckSignsConfig: TemplateConfig = {
   pageTitle: "Custom Food Truck Signs & Food Trailer Signs | Vintage Marquee Lights",
-  metaDescription: "Custom food truck signs and food trailer signs handcrafted from steel. Choose illuminated marquee letters or custom logo signage with permanent, removable, or fold-down bracket options.",
+  metaDescription: "Custom food truck signs and food trailer signs handcrafted from steel. See finished projects with illuminated marquee letters or custom logo signage and permanent, removable, or fold-down brackets.",
   keywords: ["custom food truck signs", "food truck signs", "food trailer signs", "food truck roof sign", "illuminated food truck sign", "custom mobile vendor signs"],
   
   hero: {
@@ -654,7 +654,7 @@ export const foodTruckSignsConfig: TemplateConfig = {
 // Custom Logo Signs Template
 export const logoSignsConfig: TemplateConfig = {
   pageTitle: "Custom Layered Metal Logo Signs | Vintage Marquee Lights",
-  metaDescription: "Custom metal signs built from your logo, design, or idea. Handcrafted for restaurants, bars, offices, retail stores, and any business that wants a sign that actually looks like them. Plug in and glow.",
+  metaDescription: "Browse finished custom logo signs and custom metal signs built from real logos and designs. See layered styles and project examples for restaurants, bars, offices, and retail stores.",
   keywords: ["custom business sign", "custom metal sign", "custom logo sign", "custom sign for restaurant", "custom sign for office", "custom lighted business sign", "custom sign maker"],
   
   hero: {

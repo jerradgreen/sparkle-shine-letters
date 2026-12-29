@@ -99,9 +99,10 @@ const MobileVendorSigns = () => {
           <div className="hidden lg:grid lg:grid-cols-2 gap-12 items-center">
             {/* Text on left */}
             <div className="text-left">
-              <h1 className="text-3xl xl:text-4xl font-bold text-foreground mb-4 leading-tight">
+              {/* Desktop copy of the page heading; the single <h1> element is in the mobile layout above */}
+              <div role="heading" aria-level={1} className="text-3xl xl:text-4xl font-bold text-foreground mb-4 leading-tight">
                 {foodTruckSignsConfig.hero.headline}
-              </h1>
+              </div>
               <p className="text-lg text-muted-foreground mb-4 leading-relaxed">
                 {foodTruckSignsConfig.hero.subheadline}
               </p>
@@ -393,6 +394,13 @@ const MobileVendorSigns = () => {
             </p>
             <p className="text-muted-foreground text-sm leading-relaxed">
               For fully integrated brand marks and dimensional metal logo builds, explore our <Link to="/3d-logos" className="text-primary underline hover:text-primary/80 transition-colors">Custom Logo Signs</Link>. Need freestanding illuminated letters for mobile displays and events? Check out our <Link to="/event-standup-signs" className="text-primary underline hover:text-primary/80 transition-colors">36"/48" Stand-Up Letters</Link>.
+            </p>
+            <p className="text-muted-foreground text-sm leading-relaxed">
+              Planning a sign for your truck or trailer? See our{' '}
+              <a href="https://vintagemarqueelights.com/pages/custom-food-truck-trailer-signs" target="_blank" rel="noopener" className="text-primary underline hover:text-primary/80 transition-colors">
+                custom food truck and trailer sign buyer guide
+              </a>{' '}
+              on our main site.
             </p>
           </div>
         </div>

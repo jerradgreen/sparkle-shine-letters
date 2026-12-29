@@ -304,6 +304,16 @@ const EventStandUpSigns = () => {
               36 vs 48 Inch Marquee Letters: Which Size Should You Buy?
             </a>
           </p>
+          <p className="text-sm text-muted-foreground mt-4 max-w-5xl mx-auto">
+            Buying for a campus or athletic program? Read{' '}
+            <a href="/blog/why-schools-buy-commercial-marquee-letters" className="text-primary underline hover:text-primary/80 transition-colors">
+              Why Schools Buy Commercial Marquee Letters for Events
+            </a>{' '}
+            and{' '}
+            <a href="/blog/universities-teams-marquee-letters-branding" className="text-primary underline hover:text-primary/80 transition-colors">
+              How Universities and Teams Use Marquee Letters for Branding and Recruiting
+            </a>.
+          </p>
         </div>
       </section>
 
