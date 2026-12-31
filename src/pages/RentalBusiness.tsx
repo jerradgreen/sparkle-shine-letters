@@ -41,7 +41,7 @@ const guides = [
   {
     to: '/rental-business/profitability',
     title: 'Is a Marquee Letter Rental Business Profitable?',
-    blurb: 'Per-event revenue, margins, and how operators reach break-even.',
+    blurb: 'Per-event revenue examples, operating costs, and what drives results.',
   },
 ];
 
@@ -50,7 +50,7 @@ const RentalBusiness = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>How to Start a Marquee Letter Rental Business | Vintage Marquee Lights</title>
-        <meta name="description" content="Learn how to start a profitable marquee letter rental business. Discover startup costs, inventory strategy, ROI planning, and commercial-grade equipment recommendations." />
+        <meta name="description" content="A step-by-step guide to starting a marquee letter rental business: startup costs, which inventory to buy first, pricing your rentals, financing, and commercial-grade equipment." />
         <link rel="canonical" href="https://inventory.vintagemarqueelights.com/rental-business" />
       </Helmet>
 
@@ -100,6 +100,11 @@ const RentalBusiness = () => {
               <p className="text-base text-muted-foreground leading-relaxed">
                 Success in this space depends on two critical factors: choosing durable, commercial-grade inventory that can withstand repeated transport and setup, and making smart character selections that maximize booking flexibility across a wide range of events. Operators who get both right position themselves to dominate their local market.
               </p>
+              <p className="text-base text-muted-foreground leading-relaxed">
+                This page is the how-to guide. When you're ready to compare packages and buy, see our{' '}
+                <Link to="/rental-inventory" className="text-primary hover:underline font-semibold">commercial-grade marquee letter rental inventory packages</Link>. Weighing a franchise or licensing program? Read{' '}
+                <Link to="/start-marquee-rental-business" className="text-primary hover:underline font-semibold">independent ownership vs. franchise programs</Link>.
+              </p>
             </div>
 
             {/* Customer stories */}
@@ -143,7 +148,9 @@ const RentalBusiness = () => {
                 </div>
                 <div className="space-y-6">
                   <p className="text-base text-muted-foreground leading-relaxed">
-                    A serious commercial marquee letter rental setup typically requires an initial investment of $15,000–$35,000, depending on how much inventory you want to launch with.{" "}
+                    Inventory is the largest startup cost, and the amount depends on the package you launch with. Current{" "}
+                    <Link to="/rental-inventory#packages" className="text-primary hover:underline font-semibold">rental inventory package prices</Link>{" "}
+                    are $12,600 delivered for the 25-piece Starter Pack, $25,200 for the 66-piece Pro Pack, and $34,800 for the 112-piece Elite Pack.{" "}
                     <a
                       href="https://vintagemarqueelights.approvepayments.com/"
                       target="_blank"
@@ -152,10 +159,10 @@ const RentalBusiness = () => {
                     >
                       Financing available for qualified buyers
                     </a>
-                    . This covers commercial-grade letters and numbers, protective boxes, replacement LED lighting, basic marketing materials, and a storage solution that keeps your inventory organized and accessible.
+                    . Beyond the inventory itself, plan for replacement LED bulbs, basic marketing materials, and a storage solution that keeps your inventory organized and accessible.
                   </p>
                   <p className="text-base text-muted-foreground leading-relaxed">
-                    While the upfront cost may seem significant, the long-term ROI makes it one of the strongest investments in the event rental space. Because the same inventory is rented repeatedly — often dozens or hundreds of times — revenue compounds quickly while ongoing costs remain minimal. Most operators find that consistent bookings and repeat clients make this a remarkably efficient business model.
+                    The upfront cost is significant, but the same inventory can be rented repeatedly, so ongoing inventory costs stay low after the purchase. How quickly that pays off depends on your bookings, pricing, and operating costs.
                   </p>
                 </div>
               </section>
@@ -223,14 +230,14 @@ const RentalBusiness = () => {
               <section className="rounded-2xl border border-border bg-card p-6 md:p-10">
                 <div className="flex items-center gap-3 mb-6">
                   <span className="rounded-xl bg-primary/10 p-3 text-primary"><Percent className="w-6 h-6" /></span>
-                  <h2 className="text-2xl md:text-3xl font-bold text-foreground">Profit Margins &amp; ROI Potential</h2>
+                  <h2 className="text-2xl md:text-3xl font-bold text-foreground">Revenue Examples &amp; What Drives Results</h2>
                 </div>
                 <div className="space-y-6">
                   <p className="text-base text-muted-foreground leading-relaxed">
-                    A typical 36-inch marquee letter rents for $75–$125 per letter per event. Most bookings include 4–6 characters, generating $400–$700 or more per event. With just 3–5 bookings per month, many operators generate $1,200–$3,500+ in monthly revenue from the same inventory — with minimal ongoing costs beyond transportation and occasional bulb replacement.
+                    As an illustration, a 36-inch marquee letter commonly rents for $75–$125 per letter per event. Many bookings include 4–6 characters, or roughly $400–$700 or more in gross revenue per event. At 3–5 bookings per month, that example works out to roughly $1,200–$3,500+ in monthly gross revenue from the same inventory.
                   </p>
                   <p className="text-base text-muted-foreground leading-relaxed">
-                    Many rental companies recover their initial investment within the first year through consistent bookings and repeat clients. Because commercial-grade letters are built for durability and frequent transport, they continue generating revenue for years beyond break-even. Scaling is straightforward: as demand grows, you add more inventory and expand your service area.
+                    These are illustrative gross revenue figures before your costs — transportation, labor, storage, insurance, marketing, bulb replacement, and any financing — and are not a guarantee of income. Because commercial-grade letters are built for durability and frequent transport, the same inventory can keep being rented for years. Scaling is straightforward: as demand grows, you add more inventory and expand your service area.
                   </p>
                 </div>
               </section>
@@ -313,7 +320,8 @@ const RentalBusiness = () => {
             <section className="rounded-2xl border border-primary/20 bg-primary/5 p-8 md:p-12 text-center">
               <h2 className="text-3xl font-bold mb-6 text-foreground">Ready to Launch?</h2>
               <p className="text-base text-muted-foreground leading-relaxed mb-8 max-w-2xl mx-auto">
-                If you're ready to build a marquee letter rental business with inventory that's built for the long haul, explore our complete commercial rental packages. We manufacture commercial-grade marquee letters designed specifically for rental operators who demand durability, reliability, and professional presentation.
+                If you're ready to build a marquee letter rental business with inventory that's built for the long haul, explore our{' '}
+                <Link to="/rental-inventory" className="text-primary hover:underline font-semibold">complete commercial rental inventory packages</Link>. We manufacture commercial-grade marquee letters designed specifically for rental operators who demand durability, reliability, and professional presentation.
               </p>
               <Button asChild className="bg-orange-500 hover:bg-orange-600 text-white font-semibold px-8 py-3 text-lg h-auto">
                 <Link to="/quote/rental-inventory">Request Inventory Pricing</Link>

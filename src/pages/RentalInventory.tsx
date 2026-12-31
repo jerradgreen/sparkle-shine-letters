@@ -113,12 +113,12 @@ const RentalInventory = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Marquee Letter Rental Inventory Packages | VML</title>
-        <meta name="description" content='Commercial-grade 36" and 48" marquee letter rental inventory packages for event businesses. ROI ranges, package pricing, and scalable letter, number, and symbol sets.' />
+        <title>Buy Commercial Marquee Letter Rental Inventory | 36″ &amp; 48″ Packages</title>
+        <meta name="description" content='Buy commercial-grade steel 36" and 48" marquee letters, numbers and packages for your rental or event business. No license fees. Request package pricing.' />
         <link rel="canonical" href="https://inventory.vintagemarqueelights.com/rental-inventory" />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Marquee Letter Rental Inventory Packages | VML" />
-        <meta property="og:description" content='Commercial-grade 36" and 48" marquee letter rental inventory packages for event businesses.' />
+        <meta property="og:title" content="Buy Commercial Marquee Letter Rental Inventory | 36″ &amp; 48″ Packages" />
+        <meta property="og:description" content='Commercial-grade steel 36" and 48" marquee letters, numbers and packages to buy and own for your rental or event business.' />
         <meta property="og:url" content="https://inventory.vintagemarqueelights.com/rental-inventory" />
         {/* Preload locally hosted hero image for optimal LCP */}
         <link 
@@ -138,7 +138,7 @@ const RentalInventory = () => {
             <div className="relative order-1 lg:order-2 mb-3 lg:mb-0">
               <PerformantImage
                 src={heroImageMobile}
-                alt="Professional marquee letter rental setup at Drewia Hill event showcasing profitable event rental business opportunity"
+                alt="Drewia Hill marquee letters event setup"
                 className="lg:hidden rounded-lg shadow-2xl w-full h-48 object-cover object-[center_65%]"
                 priority={true}
                 fetchPriority="high"
@@ -157,36 +157,42 @@ const RentalInventory = () => {
             {/* Copy */}
             <div className="order-2 lg:order-1 text-left">
               <p className="text-lg font-semibold text-accent mb-1 lg:mb-2 text-center lg:text-left">
-                Built for Entrepreneurs &amp; Established Event Rental Companies
+                For Rental &amp; Event Businesses Buying Inventory to Own
               </p>
               <h1 className="text-xl lg:text-2xl xl:text-3xl font-bold text-foreground mb-2 lg:mb-4 leading-tight">
-                Marquee Letter Rental Business Inventory – Commercial-Grade 36″ &amp; 48″ Letters
+                Commercial-Grade Marquee Letter Rental Inventory – 36″ &amp; 48″ Steel Letters, Numbers &amp; Packages to Own
               </h1>
               <p className="text-base lg:text-lg text-muted-foreground leading-snug lg:leading-relaxed mb-2 lg:mb-3">
-                Our commercial-grade marquee letter packages are designed for repeat rentals, long-term durability, and strong ROI. Get a proven inventory foundation with premium 36″ letters, durable finishes, and logistics handled—so you can launch faster or scale what you already have.
+                Durable powder-coated steel letters, numbers, and symbols built for repeated rentals and transport. Buy a complete package to launch a marquee letter rental business or add inventory to the event company you already run.
               </p>
+              <div className="lg:hidden mb-3">
+                <Button size="lg" className="text-lg px-8 py-6 w-full" onClick={openQuoteForm}>
+                  Request Package Pricing
+                </Button>
+                <p className="mt-2 text-center text-sm">
+                  <a href="#packages" className="text-primary underline underline-offset-2 hover:text-primary/80">See package sizes and published prices</a>
+                </p>
+              </div>
               <p className="text-sm font-semibold text-foreground leading-relaxed mb-3 lg:mb-4">
-                Rental inventory packages are revenue-producing assets — not décor. Most clients invest $15,000-$35,000 depending on configuration. With consistent bookings, many recover their investment within the first year and continue generating profit for years after.
+                This is inventory you purchase and own — not a single-event rental. No franchise, license, or royalty fees. Packages run from 25 to 112+ pieces; the 66-piece Pro Pack is the most common first order and the 112-piece Elite Pack is our Most Popular. Your investment depends on the package and options you choose.
               </p>
               <p className="text-sm font-semibold mb-3 lg:mb-4">
-                <a href="https://vintagemarqueelights.approvepayments.com/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:text-primary/80">Financing Available</a> — as low as $295/month
+                <a href="https://vintagemarqueelights.approvepayments.com/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2 hover:text-primary/80">Financing available for qualified buyers</a> — payments as low as $295/month on select packages. Amounts, rates, and terms vary and are subject to lender approval.
               </p>
 
               <div className="flex flex-col">
                 {/* Review (above CTA on mobile, below on desktop) */}
-                <div className="order-1 lg:order-2 bg-muted/30 rounded-lg p-3 lg:p-4 text-center -mt-2 lg:mt-0">
-                  <div className="flex justify-center mb-1 lg:mb-2">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 text-yellow-500 fill-yellow-500" />
-                    ))}
-                  </div>
+                <div className="order-1 lg:order-2 bg-muted/30 rounded-lg p-3 lg:p-4 text-center">
                   <blockquote className="text-sm text-muted-foreground italic mb-0.5 lg:mb-2 leading-relaxed">
-                    "The quality is exactly what we needed for our rental business. Best investment we've made for expanding our event services."
+                    “Vintage Marquee Lights helped us start with marquee signs we felt proud to put in front of clients.”
                   </blockquote>
-                  <cite className="text-sm text-foreground font-semibold">— Farrah W., Tennessee</cite>
+                  <cite className="text-sm text-foreground font-semibold not-italic">— Dion &amp; Chantal Powell, C&amp;D Marquees and Event Rentals</cite>
+                  <p className="mt-1 text-sm">
+                    <a href="#cd-marquees-story" className="text-primary underline underline-offset-2 hover:text-primary/80">Read the C&amp;D Marquees story</a>
+                  </p>
                 </div>
 
-                <div className="order-2 lg:order-1 -mt-3 lg:mt-0 lg:mb-4">
+                <div className="hidden lg:block lg:order-1 lg:mb-4">
                   <Button
                     size="lg"
                     className="text-lg px-8 py-6 w-full"
@@ -194,6 +200,9 @@ const RentalInventory = () => {
                   >
                     Request Package Pricing
                   </Button>
+                  <p className="mt-2 text-center text-sm">
+                    <a href="#packages" className="text-primary underline underline-offset-2 hover:text-primary/80">See package sizes and published prices</a>
+                  </p>
                 </div>
               </div>
             </div>
@@ -279,10 +288,15 @@ const RentalInventory = () => {
               <CardContent className="p-8">
                 <div className="flex items-center mb-4">
                   <Lightbulb className="w-8 h-8 text-primary mr-3" />
-                  <h3 className="text-2xl font-bold text-card-foreground">Investment Range</h3>
+                  <h3 className="text-2xl font-bold text-card-foreground">Package Pricing</h3>
                 </div>
-                <p className="text-3xl font-bold text-primary mb-4">$12,500–$40,000</p>
-                <p className="text-muted-foreground">Most clients invest in this range for a complete rental inventory, depending on package size and delivery location.</p>
+                <p className="text-muted-foreground mb-4">Your investment depends on the package size and options you choose. Current package prices:</p>
+                <ul className="space-y-2 text-card-foreground">
+                  <li><strong>25-piece Starter Pack:</strong> $12,600 delivered</li>
+                  <li><strong>66-piece Pro Pack:</strong> $25,200 — most common first order</li>
+                  <li><strong>112-piece Elite Pack:</strong> $34,800 — Most Popular</li>
+                </ul>
+                <p className="text-sm text-muted-foreground mt-4">Package prices include ocean freight and import duties. Other sizes and custom mixes are quoted on request.</p>
               </CardContent>
             </Card>
 
@@ -290,12 +304,18 @@ const RentalInventory = () => {
               <CardContent className="p-8">
                 <div className="flex items-center mb-4">
                   <Package className="w-8 h-8 text-secondary mr-3" />
-                  <h3 className="text-2xl font-bold text-card-foreground">Best Price</h3>
+                  <h3 className="text-2xl font-bold text-card-foreground">You Own the Inventory</h3>
                 </div>
-                <p className="text-3xl font-bold text-secondary mb-4">~$300 per letter (Elite Pack)</p>
+                <p className="text-muted-foreground mb-4">You buy the letters outright. There are no franchise, license, or royalty fees, and no territory restrictions. Larger packages carry a lower per-letter price.</p>
                 <p className="text-muted-foreground">Includes 36″ self-standing marquee letters made of powder-coated steel, with LED bulbs and reusable foam-lined transport boxes and more!</p>
               </CardContent>
             </Card>
+          </div>
+
+          <div className="text-center mb-8">
+            <Button size="lg" className="text-lg px-8 py-6 w-full sm:w-auto" onClick={openQuoteForm}>
+              Request Package Pricing
+            </Button>
           </div>
 
           <div className="text-center">
@@ -420,7 +440,7 @@ const RentalInventory = () => {
             If you're building or expanding a marquee letter rental business, your inventory determines your earning capacity. Our commercial-grade 36″ letters are the industry standard for rental companies, with 48″ options available for larger-scale displays and premium bookings. Complete inventory includes letters, numbers, symbols, and optional double-row display stands — allowing you to service weddings, corporate events, school functions, milestone celebrations, and fully custom names or event titles without turning away high-value bookings.
           </p>
           <p className="text-base text-muted-foreground leading-relaxed">
-            This page outlines realistic inventory investment ranges (typically $12,000–$35,000 depending on scope), revenue potential per event, and how to structure scalable inventory correctly from the start.
+            This page covers package sizes and current package pricing, illustrative per-event revenue examples, and how to structure scalable inventory correctly from the start.
           </p>
         </div>
       </section>
@@ -538,19 +558,19 @@ const RentalInventory = () => {
       {/* ROI Section */}
       <section id="pricing-packages" className="py-16 px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-center mb-8 text-foreground">What Does the ROI Look Like for a Marquee Letter Rental Business?</h2>
+          <h2 className="text-3xl font-bold text-center mb-8 text-foreground">What Can a Marquee Letter Rental Business Bring In? Illustrative Examples</h2>
           <div className="space-y-4">
             <p className="text-base text-muted-foreground leading-relaxed">
-              Unlike many event investments that are single-use or trend-dependent, commercial-grade marquee letters are durable revenue assets designed to generate repeat bookings for years.
+              Unlike many event purchases that are single-use or trend-dependent, commercial-grade marquee letters are durable inventory designed to be rented again and again.
             </p>
             <p className="text-base text-muted-foreground leading-relaxed">
-              A typical 36″ marquee letter rental ranges from $75–$125 per letter per event, depending on market and event type. Many bookings include 4–6 letters or numbers, placing average event revenue between $400–$700+ per booking.
+              As an illustration, a 36″ marquee letter rental commonly ranges from $75–$125 per letter per event, depending on market and event type. Many bookings include 4–6 letters or numbers, which works out to roughly $400–$700+ in gross revenue per booking.
             </p>
             <p className="text-base text-muted-foreground leading-relaxed">
-              For rental companies securing just 3–5 events per month, that can represent $1,200–$3,500+ in monthly revenue from the same inventory set.
+              At 3–5 events per month, that example works out to roughly $1,200–$3,500+ in monthly gross revenue from the same inventory set.
             </p>
             <p className="text-base text-muted-foreground leading-relaxed">
-              While results vary based on pricing, marketing, and local demand, many operators recover their initial investment within the first year and continue generating revenue long after break-even. Because the letters are built from steel and designed for transport, they're intended to withstand frequent rentals and long-term use.
+              These figures are illustrative gross revenue before your costs — delivery, labor, storage, insurance, marketing, and financing — and are not a guarantee of income. Actual results depend on your pricing, marketing, and local demand. Because the letters are built from steel and designed for transport, they're intended to withstand frequent rentals and long-term use.
             </p>
             <p className="text-base text-muted-foreground leading-relaxed">
               Rather than viewing marquee letters as décor, successful event businesses treat them as scalable inventory — assets that can book across weddings, corporate events, proms, milestone birthdays, and private parties year after year.
@@ -568,11 +588,11 @@ const RentalInventory = () => {
           <div className="space-y-8">
             <div>
               <h3 className="text-xl font-semibold text-foreground mb-2">How much does it cost to start a marquee letter rental business?</h3>
-              <p className="text-base text-muted-foreground leading-relaxed">Startup investment varies depending on inventory size, but most professional rental operators begin with $15,000–$35,000 in commercial-grade letters, numbers, and toppers. The key is selecting high-demand characters that book consistently across weddings, corporate events, and private parties.</p>
+              <p className="text-base text-muted-foreground leading-relaxed">Inventory is the largest startup cost, and it depends on the package you choose. Current package prices are $12,600 delivered for the 25-piece Starter Pack, $25,200 for the 66-piece Pro Pack, and $34,800 for the 112-piece Elite Pack. The key is selecting high-demand characters that book consistently across weddings, corporate events, and private parties.</p>
             </div>
             <div>
               <h3 className="text-xl font-semibold text-foreground mb-2">How much can you make renting marquee letters?</h3>
-              <p className="text-base text-muted-foreground leading-relaxed">A typical 36″ marquee letter rents for $75–$125 per letter per event. Most bookings include 4–6 letters or numbers, generating $400–$700+ per event. With just 3–5 bookings per month, many operators generate $1,200–$3,500+ monthly from the same inventory.</p>
+              <p className="text-base text-muted-foreground leading-relaxed">As an illustration, a 36″ marquee letter commonly rents for $75–$125 per letter per event. Many bookings include 4–6 letters or numbers, or roughly $400–$700+ in gross revenue per event. At 3–5 bookings per month, that example works out to roughly $1,200–$3,500+ in monthly gross revenue before costs. Actual results vary by market.</p>
             </div>
             <div>
               <h3 className="text-xl font-semibold text-foreground mb-2">What inventory should I buy first?</h3>
@@ -580,7 +600,7 @@ const RentalInventory = () => {
             </div>
             <div>
               <h3 className="text-xl font-semibold text-foreground mb-2">How long does it take to recover your investment?</h3>
-              <p className="text-base text-muted-foreground leading-relaxed">Many rental companies recover their initial investment within the first year through consistent bookings and repeat clients. Because commercial-grade letters are built for durability and transport, they continue generating revenue for years beyond break-even.</p>
+              <p className="text-base text-muted-foreground leading-relaxed">It depends on the package you buy, what you charge, how often you book, and your operating costs, so we do not promise a payback period. Because commercial-grade letters are built for durability and transport, the same inventory can keep being rented for years.</p>
             </div>
             <div>
               <h3 className="text-xl font-semibold text-foreground mb-2">Are commercial marquee letters different from decorative props?</h3>
@@ -603,7 +623,7 @@ const RentalInventory = () => {
                 <div className="mb-6">
                   <h2 className="text-2xl font-bold mb-4 text-foreground">You Don't Need a Franchise. You Just Need the Right Inventory.</h2>
                   <p className="text-base text-muted-foreground leading-relaxed">
-                    Get your own collection of professional-grade marquee letters — built to last, ready to rent, and designed to pay for themselves fast. No royalty fees. No chasing suppliers. Just premium product and full control.
+                    Get your own collection of professional-grade marquee letters — built to last and ready to rent. No royalty fees. No chasing suppliers. Just premium product and full control.
                   </p>
                 </div>
 
@@ -1032,7 +1052,7 @@ const RentalInventory = () => {
               </div>
               <h3 className="text-2xl font-bold mb-4 text-foreground">Step 3: Launch, Rent, and Grow</h3>
               <p className="text-muted-foreground leading-relaxed">
-                Start booking rentals, keep every dollar, and grow a business that's fully yours — with products that pay for themselves again and again.
+                Start booking rentals and grow a business that's fully yours — with inventory you own and can rent again and again, and no royalties to pay.
               </p>
               <div className="mt-6 flex justify-center">
                 <div className="w-16 h-0.5 bg-primary"></div>
@@ -1316,6 +1336,15 @@ const RentalInventory = () => {
             <li>
               <Link to="/rental-business/profitability" className="text-primary hover:underline font-semibold">Marquee Letter Rental Business Profitability Guide</Link>
             </li>
+            <li>
+              <Link to="/rental-business" className="text-primary hover:underline font-semibold">How to Start a Marquee Letter Rental Business</Link>
+            </li>
+            <li>
+              <Link to="/start-marquee-rental-business" className="text-primary hover:underline font-semibold">Independent Ownership vs. Franchise and Licensing Programs</Link>
+            </li>
+            <li>
+              <Link to="/marquee-letters-for-event-pros" className="text-primary hover:underline font-semibold">Adding Marquee Letters to an Existing Event Business</Link>
+            </li>
           </ul>
         </div>
       </section>
@@ -1521,10 +1550,10 @@ const RentalInventory = () => {
             Starting a marquee letter rental business begins with choosing high-demand inventory that can book consistently across weddings, corporate events, proms, and private parties. The most successful rental companies focus on versatile 36″ letters, popular numbers, and word toppers that maximize booking flexibility while minimizing storage complexity.
           </p>
           <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-            Instead of piecing inventory together over time, many entrepreneurs launch faster with complete, ready-to-rent packages that include durable steel letters, LED lighting, protective transport boxes, and a proven mix of high-demand characters. With proper pricing, marketing, and local vendor partnerships, many rental businesses recover their initial investment within the first year and continue generating revenue from the same inventory for years to come.
+            Instead of piecing inventory together over time, many entrepreneurs launch faster with complete, ready-to-rent packages that include durable steel letters, LED lighting, protective transport boxes, and a proven mix of high-demand characters. With proper pricing, marketing, and local vendor partnerships, the same inventory can be rented for years to come.
           </p>
           <p className="text-sm md:text-base text-muted-foreground leading-relaxed mt-4">
-            Our marquee letter rental business packages are built for entrepreneurs and established event rental companies nationwide who want commercial-grade inventory designed for repeat bookings, safe transport, and long-term profitability. These are revenue-producing rental assets — not decorative props — engineered specifically for professional rental operations.
+            Our marquee letter rental business packages are built for entrepreneurs and established event rental companies nationwide who want commercial-grade inventory designed for repeat bookings, safe transport, and long-term use. These are revenue-producing rental assets — not decorative props — engineered specifically for professional rental operations.
           </p>
         </div>
       </section>

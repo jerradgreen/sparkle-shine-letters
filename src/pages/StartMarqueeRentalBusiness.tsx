@@ -8,7 +8,7 @@ const StartMarqueeRentalBusiness = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Start a Marquee Letter Rental Business (No Franchise Fees) | Vintage Marquee Lights</title>
-        <meta name="description" content="Looking to start a marquee letter rental business? Compare franchise programs vs independent ownership. Buy commercial-grade inventory with zero annual fees." />
+        <meta name="description" content="Starting a marquee letter rental business? Compare franchise and licensing programs with independent ownership, and buy commercial-grade inventory with no annual fees." />
         <link rel="canonical" href="https://inventory.vintagemarqueelights.com/start-marquee-rental-business" />
       </Helmet>
 
@@ -98,7 +98,9 @@ const StartMarqueeRentalBusiness = () => {
             <div className="border-l-4 border-primary pl-4">
               <h3 className="text-lg font-semibold text-foreground mb-1">Complete Starter Packages</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Instead of guessing which letters you need, we offer complete rental inventory packages based on years of booking data. You get the exact mix of vowels, consonants, and numbers needed to service multiple weddings or corporate events in the same weekend.
+                Instead of guessing which letters you need, we offer complete{' '}
+                <Link to="/rental-inventory" className="text-primary hover:underline font-semibold">commercial-grade marquee letter rental inventory packages</Link>{' '}
+                based on years of booking data. You get the exact mix of vowels, consonants, and numbers needed to service multiple weddings or corporate events in the same weekend.
               </p>
             </div>
           </div>
@@ -128,12 +130,12 @@ const StartMarqueeRentalBusiness = () => {
         </div>
 
         <div className="mb-12">
-          <h2 className="text-2xl font-semibold text-foreground mb-4">The Financial Reality: ROI and Break-Even</h2>
+          <h2 className="text-2xl font-semibold text-foreground mb-4">The Financial Picture: Illustrative Examples</h2>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            The math on an independent marquee rental business is compelling because the overhead is low and the per-event revenue is high. A typical "MR &amp; MRS" or "LOVE" setup rents for $300 to $600 depending on your market. Corporate setups spelling a company name or hashtag often rent for $700 to $1,500+.
+            As an illustration, a typical "MR &amp; MRS" or "LOVE" setup rents for $300 to $600 depending on your market. Corporate setups spelling a company name or hashtag often rent for $700 to $1,500+. These are gross revenue examples before your costs, not a guarantee of income.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            Because you are not paying thousands of dollars in annual licensing fees, your break-even point arrives much faster. Most of our rental package customers recover their full initial investment within 12 to 18 months of consistent weekend bookings. After that, the revenue is pure profit minus your minimal storage and transportation costs.
+            With independent ownership there are no annual licensing fees or royalties taken out of that revenue. You still carry your own costs — storage, transportation, labor, insurance, marketing, and any financing — and how quickly the inventory pays off depends on your bookings and pricing.
           </p>
           <Link to="/rental-business/profitability" className="text-primary hover:underline font-semibold text-sm">
             Read our deep dive into marquee rental profitability and pricing strategy
@@ -147,23 +149,26 @@ const StartMarqueeRentalBusiness = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <a 
-              href="https://own.vintagemarqueelights.com" 
+            <Link
+              to="/quote/rental-inventory"
               className="inline-block bg-primary text-primary-foreground px-8 py-4 rounded font-bold text-lg hover:opacity-90 transition-opacity shadow-sm"
-              target="_blank"
-              rel="noopener noreferrer"
             >
-              View Rental Packages &amp; Pricing
-            </a>
-            <Link 
-              to="/marquee-letters-for-event-pros"
+              Request Package Pricing
+            </Link>
+            <Link
+              to="/rental-inventory"
               className="inline-block border-2 border-primary text-primary px-8 py-4 rounded font-bold text-lg hover:bg-primary/10 transition-colors"
             >
-              Already Run an Event Business?
+              View Rental Inventory Packages
             </Link>
           </div>
-          <p className="text-xs text-muted-foreground mt-4">
-            Clicking "View Rental Packages" will take you to our dedicated business ownership portal.
+          <p className="text-sm text-muted-foreground mt-4">
+            Already run an event business?{' '}
+            <Link to="/marquee-letters-for-event-pros" className="text-primary hover:underline font-semibold">See marquee letters for event professionals</Link>.
+          </p>
+          <p className="text-xs text-muted-foreground mt-3">
+            You can also visit our separate{' '}
+            <a href="https://own.vintagemarqueelights.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">business ownership portal</a>.
           </p>
         </div>
 

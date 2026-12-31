@@ -33,3 +33,9 @@
 - [x] Reposition inventory descriptions as style browsing and finished project examples; keep titles, H1 text, canonicals, and indexability.
 - [x] Add contextual internal links to the four unindexed pages and reduce the three custom routes to one `<h1>` element each.
 - [x] Verify build, prerendered output, desktop/mobile rendering, and quote entry links; stop before deployment.
+
+- [x] Make `/rental-inventory` the primary purchase page: title, description, H1/hero, above-fold pricing CTA, verified C&D proof, ownership message.
+- [x] Replace conflicting price ranges and payback claims on the three rental pages with confirmed package prices and labeled illustrative gross-revenue examples.
+- [x] Differentiate `/rental-business` (how-to) and `/start-marquee-rental-business` (ownership vs licensing); route primary leads to `/quote/rental-inventory`.
+- [x] Verify build, typecheck, analytics tests, and desktop/mobile flow without submitting forms.
+- [ ] Awaiting Jerrad: approve guide-vs-pricing lead tracking (needs a hidden field on Cognito form 1); confirm flagged claims.
