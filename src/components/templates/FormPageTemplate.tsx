@@ -34,13 +34,15 @@ export const FormPageTemplate = ({
   children 
 }: FormPageTemplateProps) => {
   const containerId = `cognito-form-container-${formId}`;
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
   const cleanCanonicalUrl = `https://inventory.vintagemarqueelights.com${pathname}`;
   const serializedPrefill = JSON.stringify(prefill ?? {});
+  // Quote and guide reuse the same Form 1 component; refresh intent on SPA navigation.
+  const rentalLocation = formId === '1' ? pathname + search : '';
   const formPrefill = useMemo(() => ({
     ...JSON.parse(serializedPrefill),
-    ...(ATTRIBUTION_READY_FORM_IDS.includes(formId) ? { AdAttribution: getQuoteAttribution() } : {}),
-  }), [serializedPrefill, formId]);
+    ...(ATTRIBUTION_READY_FORM_IDS.includes(formId) ? { AdAttribution: getQuoteAttribution(formId) } : {}),
+  }), [serializedPrefill, formId, rentalLocation]);
 
   useEffect(() => {
     let isMounted = true;

@@ -38,4 +38,7 @@
 - [x] Replace conflicting price ranges and payback claims on the three rental pages with confirmed package prices and labeled illustrative gross-revenue examples.
 - [x] Differentiate `/rental-business` (how-to) and `/start-marquee-rental-business` (ownership vs licensing); route primary leads to `/quote/rental-inventory`.
 - [x] Verify build, typecheck, analytics tests, and desktop/mobile flow without submitting forms.
-- [ ] Awaiting Jerrad: approve guide-vs-pricing lead tracking (needs a hidden field on Cognito form 1); confirm flagged claims.
+- [ ] Awaiting Jerrad: confirm previously flagged rental claims.
+- [x] Enable owner-approved Form 1 attribution with separate guide/pricing intent and unchanged existing prefills.
+- [x] Verify tagged/untagged, privacy, storage failure, mocked Cognito and mobile flows; analytics, typecheck and production build.
+- [x] Prepare preview commit report; leave deployment to Jerrad. Live Cognito schema cannot be independently read in this session; exact field relies on owner confirmation.
